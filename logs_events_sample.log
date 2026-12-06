@@ -1,0 +1,25 @@
+2026-09-01T08:00:00Z | INFO | auth-api | AUTH_LOGIN_OK | User session created
+2026-09-01T08:00:02Z | WARN | payment-worker | PAY_RETRY | Payment retry scheduled
+2026-09-01T08:00:05Z | ERROR | payment-worker | PAY_TIMEOUT | Payment provider timeout
+2026-09-01T08:00:07Z | INFO | user-service | USER_PROFILE_READ | Profile loaded
+2026-09-01T08:00:09Z | ERROR | gateway | HTTP_502 | Upstream service unavailable
+2026-09-01T08:00:12Z | ERROR | payment-worker | PAY_TIMEOUT | Payment provider timeout
+2026-09-01T08:00:15Z | DEBUG | cache | CACHE_MISS | Cache entry not found
+2026-09-01T08:00:18Z | ERROR | gateway | HTTP_502 | Upstream service unavailable
+2026-09-01T08:00:20Z | INFO | auth-api | AUTH_LOGOUT | User session closed
+2026-12-06T08:00:00Z | INFO | AuthService | AUTH001 | Пользователь вошел в систему
+2026-12-06T08:05:00Z | ERROR | AuthService | AUTH002 | Неверный пароль
+2026-12-06T08:10:00Z | WARNING | Database | DB001 | Высокая нагрузка
+2026-12-06T08:15:00Z | INFO | UserService | USER001 | Новый пользователь
+2026-12-06T08:20:00Z | ERROR | PaymentService | PAY001 | Ошибка оплаты
+2026-12-06T08:25:00Z | INFO | PaymentService | PAY002 | Оплата прошла успешно
+2026-12-06T08:30:00Z | WARNING | Server | SRV001 | Повышенная загрузка CPU
+2026-12-06T08:35:00Z | ERROR | Database | DB002 | Ошибка подключения
+2026-12-06T08:40:00Z | INFO | ArticleService | ART001 | Статья опубликована
+2026-12-06T08:45:00Z | ERROR | ArticleService | ART002 | Ошибка публикации
+2026-12-06T09:00:00Z | INFO | AuthService | AUTH001 | Пользователь вошел в систему
+2026-12-06T09:05:00Z | WARNING | Database | DB001 | Высокая нагрузка
+2026-12-06T09:10:00Z | ERROR | PaymentService | PAY001 | Ошибка оплаты
+2026-12-06T09:15:00Z | INFO | UserService | USER002 | Профиль обновлен
+2026-12-06T09:20:00Z | ERROR | Server | SRV002 | Внутренняя ошибка сервера
+повреждённая строка для проверки обработки ошибок

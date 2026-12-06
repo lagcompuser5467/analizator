@@ -1,0 +1,10 @@
+2026-09-01T08:00:00Z | INFO | auth-api | AUTH_LOGIN_OK | User session created
+2026-09-01T08:00:02Z | WARN | payment-worker | PAY_RETRY | Payment retry scheduled
+2026-09-01T08:00:05Z | ERROR | payment-worker | PAY_TIMEOUT | Payment provider timeout
+2026-09-01T08:00:07Z | INFO | user-service | USER_PROFILE_READ | Profile loaded
+2026-09-01T08:00:09Z | ERROR | gateway | HTTP_502 | Upstream service unavailable
+2026-09-01T08:00:12Z | ERROR | payment-worker | PAY_TIMEOUT | Payment provider timeout
+2026-09-01T08:00:15Z | DEBUG | cache | CACHE_MISS | Cache entry not found
+2026-09-01T08:00:18Z | ERROR | gateway | HTTP_502 | Upstream service unavailable
+2026-09-01T08:00:20Z | INFO | auth-api | AUTH_LOGOUT | User session closed
+повреждённая строка для проверки обработки ошибок

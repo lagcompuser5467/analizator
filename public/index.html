@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101522"><title>Analyzator — журнал событий</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar"><div class="brand"><div class="brand-mark">A</div><div><b>ANALYZATOR</b><small>LOG MONITORING</small></div></div><div class="side-label">РАБОЧЕЕ ПРОСТРАНСТВО</div><div class="nav active">▦ <span>Обзор</span></div><div class="side-note"><span class="dot"></span> Локальный режим</div><div class="sidebar-bottom">Анализатор журналов<br><small>Node.js · версия 2.1</small></div></aside>
+  <main class="main">
+    <header class="topbar"><div><div class="eyebrow">МОНИТОРИНГ / ОБЗОР</div><h1>Анализ журналов</h1><p>Загрузи файл, чтобы увидеть статистику и события.</p></div><button id="sampleBtn" class="ghost">Загрузить пример</button></header>
+    <section class="upload" id="dropzone"><div class="upload-icon">⇧</div><div class="upload-copy"><b>Перетащи файл журнала сюда</b><span>Поддерживаются .log и .txt · до 20 МБ</span></div><label class="button" for="fileInput">Выбрать файл</label><input id="fileInput" type="file" accept=".log,.txt,text/plain" hidden></section>
+    <div id="status" class="status">Ожидается файл журнала</div>
+    <section class="stats-grid">
+      <article class="stat-card"><div class="stat-top">ВСЕГО СТРОК <span>▤</span></div><div class="stat-value" id="total">—</div><div class="stat-foot">Строк в загруженном файле</div></article>
+      <article class="stat-card"><div class="stat-top">КОРРЕКТНЫЕ <span class="green">✓</span></div><div class="stat-value" id="valid">—</div><div class="stat-foot">Успешно распознано</div></article>
+      <article class="stat-card"><div class="stat-top">ОШИБКИ <span class="red">!</span></div><div class="stat-value" id="errors">—</div><div class="stat-foot">События уровня ERROR</div></article>
+      <article class="stat-card"><div class="stat-top">ПОВРЕЖДЁННЫЕ СТРОКИ <span class="amber">⚠</span></div><div class="stat-value" id="invalid">—</div><div class="stat-foot">Не прошли проверку формата</div></article>
+    </section>
+    <section class="charts-grid"><article class="panel"><div class="panel-head"><div><h2>Распределение событий</h2><p>Количество по уровням журнала</p></div></div><div id="levelChart" class="level-chart empty">Здесь появится диаграмма</div></article><article class="panel"><div class="panel-head"><div><h2>Активность</h2><p>Количество событий по часам UTC</p></div></div><div id="activityChart" class="activity-chart empty">Здесь появится график</div></article></section>
+    <section class="lower-grid"><article class="panel"><div class="panel-head"><div><h2>Частые коды ошибок</h2><p>Рейтинг событий ERROR</p></div></div><div id="topErrors" class="rank-list empty">Нет данных</div></article><article class="panel"><div class="panel-head"><div><h2>Источники событий</h2><p>Сервисы, записавшие события</p></div></div><div id="sources" class="source-list empty">Нет данных</div></article></section>
+    <section class="panel events-panel"><div class="panel-head events-head"><div><h2>Журнал событий</h2><p id="eventCount">Все распознанные записи</p></div><div class="export-actions"><button id="jsonBtn" class="ghost" disabled>Экспорт JSON</button><button id="csvBtn" class="ghost" disabled>Экспорт CSV</button></div></div>
+      <div class="filters"><input id="search" placeholder="Поиск по сообщению, коду или источнику..." disabled><select id="levelFilter" disabled><option value="">Все уровни</option><option>TRACE</option><option>DEBUG</option><option>INFO</option><option>WARN</option><option>ERROR</option></select><select id="sourceFilter" disabled><option value="">Все источники</option></select></div>
+      <div class="table-wrap"><table><thead><tr><th>ВРЕМЯ (UTC)</th><th>УРОВЕНЬ</th><th>ИСТОЧНИК</th><th>КОД СОБЫТИЯ</th><th>СООБЩЕНИЕ</th></tr></thead><tbody id="eventRows"><tr><td colspan="5" class="empty-cell">Загрузи журнал для просмотра записей</td></tr></tbody></table></div><div class="table-footer" id="tableFooter">—</div>
+    </section>
+    <section class="panel invalid-panel" id="invalidPanel" hidden><div class="panel-head"><div><h2>Некорректные строки</h2><p>Записи, которые парсер не смог распознать</p></div></div><div id="invalidRows"></div></section>
+    <footer>Analyzator · данные обрабатываются локально на твоём компьютере</footer>
+  </main>
+</div><script src="/app.js"></script>
+</body></html>
